@@ -1,0 +1,19 @@
+# Private local data
+class_fund_data.json
+
+# Python cache and build artifacts
+__pycache__/
+*.py[cod]
+build/
+dist/
+*.spec
+
+# Local virtual environments
+.venv/
+.venv-build/
+
+# Editor and OS files
+.vscode/
+.idea/
+Thumbs.db
+Desktop.ini
